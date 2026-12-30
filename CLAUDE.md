@@ -1,0 +1,1 @@
+Set-Content -Path .\CLAUDE.md -Value "@AGENTS.md" -Encoding UTF8

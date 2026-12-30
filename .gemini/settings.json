@@ -1,0 +1,7 @@
+@"
+{
+  "context": {
+    "fileName": "AGENTS.md"
+  }
+}
+"@ | Set-Content -Path .\.gemini\settings.json -Encoding UTF8
